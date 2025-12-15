@@ -1,0 +1,215 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.screen {
+    max-width: 2000px;
+    min-height: 700px;
+    background-color: rgb(10, 165, 61);
+}
+
+.container {
+    position: relative;
+    width: 850px;
+    height: 600px;
+    background-color: aliceblue;
+    display: inline-block;
+    margin: 3vh 35vh;
+    z-index: 4;
+}
+
+.content {
+    position: absolute;
+    left: 450px;
+    top: 30px;
+    z-index: 3;
+    font-weight: bold;
+}
+
+.RS {
+    display: inline-block;
+    font-size: 30px;
+    margin-top: 90px;
+}
+
+.num {
+    display: inline-block;
+    font-size: 80px;
+}
+
+p {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+img {
+    width: 70px;
+    height: 70px;
+    margin-top: 20px;
+    margin-left: 5px;
+    display: inline-block;
+
+}
+
+ul {
+    margin-top: 50px;
+}
+
+.button {
+    width: 150px;
+    height: 45px;
+    color: white;
+    background-color: red;
+    font-size: 13px;
+    padding-left: 27px;
+    padding-top: 13px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    border-radius: 50px;
+    margin-top: 17px;
+}
+
+.imgcon {
+    position: relative;
+    right: 60px;
+    top: 45px;
+    width: 400px;
+    height: 510px;
+    z-index: 2;
+    background-color: rgba(71, 207, 36, 0.986);
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+    border-radius: 5px;
+}
+
+.apple {
+    width: 495px;
+    height: 495px;
+    position: relative;
+    right: 120px;
+    bottom: 40px;
+    
+    
+   
+    
+}
+
+#icon {
+    font-size: 30px;
+    color: white;
+    position: absolute;
+    bottom: 450px;
+    right: 350px;
+    z-index: 1;
+
+}
+
+#icon2 {
+    position: absolute;
+    top: 30px;
+    right: 22px;
+    font-size: 30px;
+    color: white;
+}
+
+.white {
+    background-color: rgb(247, 237, 237);
+    /* border-radius: 10px; */
+    width: 450px;
+    height: 89px;
+position: absolute;
+bottom: 0;
+
+}
+
+.img1 {
+    display: inline-block;
+    border: 1px;
+    border-radius: 5px;
+    border-style: double;
+    border-color: black;
+    background-color:white;
+        width: 80px;
+    height: 80px;
+    position: relative;
+    left: 6vh;
+    top:4px;
+box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    
+    
+}
+
+.img2 {
+    display: inline-block;
+    border: 1px;
+    border-radius: 5px;
+    border-style: double;
+    border-color: black;
+    background-color: white;
+    width: 80px;
+    height: 80px;
+    position: relative;
+    left: 6vh;
+        top:4px;
+box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.img3 {
+    display: inline-block;
+    border: 1px;
+    border-radius: 5px;
+    border-style: double;
+    border-color: black;
+    background-color: white;
+        width: 80px;
+    height: 80px;
+    position: relative;
+    left: 6vh;
+        top:4px;
+box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+.img4{
+    display: inline-block;
+    border: 1px;
+    border-style: double;
+    border-color: black;
+    border-radius: 5px;
+    background-color: white;
+        width: 80px;
+    height: 80px;
+    position: relative;
+    left: 6vh;
+        top:4px;
+box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+img{
+ width: auto;
+ position: relative;
+ bottom: 10px;
+ right: 10px;
+
+}
+
+.set1{
+    position: absolute;
+    right: -2vh;
+    top: -3vh;
+
+}
+.set2{
+    position: absolute;
+    left:-3vh;
+    top: -2vh;
+    
+}
+.set3{
+    position: absolute;
+   left: 0vh;
+    top: -3vh;
+}
+.set4{
+    position: absolute;
+    right: -1vh;
+    top: -3vh;
+}
